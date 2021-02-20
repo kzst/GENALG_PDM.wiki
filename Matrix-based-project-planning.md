@@ -5,6 +5,7 @@ First, please use DEMO.m
 Implemented Scheduling Problems:
 
 CTCTP: Continuous Time-Cost Trade-off Problem
+
 DTCTP: Discrete Time-Cost Trade-off Problem
 CTQCTP: Continuous Time-Quality-Cost Trade-off Problem
 DTQCTP: Discrete Time-Quality-Cost Trade-off Problem 
